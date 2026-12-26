@@ -1,0 +1,30 @@
+[build-system]
+requires=["setuptools>=77"]
+build-backend="setuptools.build_meta"
+[project]
+name="parseaudit"
+version="0.1.0"
+description="Rescore saved generations under stated extraction rules"
+readme="README.md"
+requires-python=">=3.10"
+license="MIT"
+license-files=["LICENSE"]
+keywords=["evaluation","extraction","rescoring","interval"]
+classifiers=[
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+]
+dependencies=[]
+authors=[{name="Prabhu Rangaraju",email="prabhu.evals@gmail.com"}]
+maintainers=[{name="Prabhu Rangaraju",email="prabhu.evals@gmail.com"}]
+[project.optional-dependencies]
+demo=["streamlit"]
+[project.scripts]
+parseaudit="parseaudit.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]
+[project.urls]
+Homepage="https://github.com/pchi1606/parseaudit"
+Repository="https://github.com/pchi1606/parseaudit"
+Issues="https://github.com/pchi1606/parseaudit/issues"

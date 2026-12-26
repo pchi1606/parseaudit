@@ -1,0 +1,3 @@
+include README.md LICENSE pyproject.toml CHANGELOG.md CITATION.cff
+include tests/test_parseaudit.py
+include demo/streamlit_app.py
